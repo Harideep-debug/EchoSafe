@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# EchoSafe Data
+sos_log.json
+
+# OS Files
+.DS_Store
+Thumbs.db

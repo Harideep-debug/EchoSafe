@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: echosafe-backend
+    env: python
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: gunicorn --chdir backend app:app
+    envVars:
+      - key: FLASK_ENV
+        value: production
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: MURF_API_KEY
+        sync: false
+
+  - type: static
+    name: echosafe-frontend
+    staticPublishDir: frontend
